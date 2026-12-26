@@ -137,6 +137,7 @@ CLIs without the 🤖 badge are **established tools that work well with agents**
 - [Sendblue CLI](https://sendblue.co) 🤖 - iMessage integration for agents. [`skill`](sendblue-cli/SKILL.md)
 - [Kapso CLI](https://kapso.ai) 🤖 - WhatsApp messaging from the terminal. [`skill`](kapso-cli/SKILL.md)
 - [Mailcoach CLI](https://mailcoach.app) 🤖 - Email campaigns and transactional email management. [`skill`](mailcoach-cli/SKILL.md)
+- [Alook CLI](https://github.com/alookai/alook) 🤖 - Agent-first CLI for multiplayer team chat rooms: pull mentions, read channel history, send messages/attachments, manage shared task marks, and schedule reminders with structured JSON output ([alook.ai](https://alook.ai)). [`skill`](alook-cli/SKILL.md)
 
 ### Payments & Commerce
 
